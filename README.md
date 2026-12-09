@@ -20,3 +20,6 @@ An end-to-end **Fake News Detection & Credibility Analyzer** built as a Final Ye
 
 ## 🌐 Live Deployment
 Deploy directly from this GitHub repository using [Streamlit Community Cloud](https://share.streamlit.io/) with `app.py` as the main file path.
+
+
+https://gaztvp2zuctvmilkwzxgmu.streamlit.app/
